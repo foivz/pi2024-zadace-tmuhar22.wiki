@@ -1,1 +1,1 @@
-Dobrodošli u pi2024-zadace-tmuhar22 wiki!
+# Specifikacija softverskih zahtjeva za Sustav za praćenje narudžbi u studentskom restoranu
