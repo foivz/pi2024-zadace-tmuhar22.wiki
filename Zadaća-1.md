@@ -151,3 +151,7 @@ Skica zaslona za prijavu u aplikaciju
 
 Skica zaslona za recenziju obroka
 ![Recenzija obroka](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20210209.png)
+
+Skica zaslona za narudžbe a la carte
+![Narudžbe a la carte](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20211632.png)
+
