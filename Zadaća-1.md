@@ -115,6 +115,6 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Prioritet [1-5]    | 3    |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-
+## 3.1.Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
 
