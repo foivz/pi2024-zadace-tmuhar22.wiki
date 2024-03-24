@@ -38,7 +38,7 @@ U 3. poglavlju definiramo funkcionalne zahtjeve za MeniKritik koje programeri i 
 U 4. poglavlju definiramo nefunkcionalne zahtjeve za MeniKritik koji se odnose na izgled i upotrebljivost softvera. <br />
 U 5. poglavlju su prikazane skice koje olakšavaju vizualizaciju interakcije korisnika sa sustavom.
 
-## Općeniti opis
+## 2. Općeniti opis
 ### 2.1.Perspektiva proizvoda
 MeniKritik je zamišljen kao novi informacijski sustav za potporu rada restorana SCVZ-a i nije neovisan i samostalan sustav, već je dio većeg sustava koji obuhvaća različite procese u studentskom restoranu. Ovaj sustav integrira se s postojećim sustavima SCVZ-a kako bi pružio podršku u upravljanju narudžbama, recenzijama i poboljšanju ponude hrane. Softversko rješenje mora biti u mogućnosti integrirati se s bazom podataka SCVZ-a radi pohrane podataka o narudžbama i recenzijama, kao i s POS sustavom za evidenciju plaćanja. Softversko rješenje koristi operacijski sustav i nema potrebu izravno koristiti hardver ili komunikacijske tehnologije. MeniKritik bi trebao imati aplikaciju koju će koristiti krajnji korisnici na svojim mobilnim uređajima, stolnim računalima i tabletima. 
 ### 2.2.Funkcije proizvoda 
@@ -69,7 +69,7 @@ Ograničenja koja mogu djelovati ograničavajuće na razvoj softverskog rješenj
 Tijekom izrade softverskog rješenja ne očekuju se značajne promjene koje bi utjecale na izradu sustava. U budućnosti su moguće promjene zakonske regulative koje bi zahtjevale prilagodbu softverskog rješenja u smislu zaštite privatnosti podataka ili tehnološke promjene izlaska novog operacijskog sustava koja bi zahtjevala prilagodbu sučelja. 
 ### 2.6.Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
-## Funkcionalni zahtjevi
+## 3. Funkcionalni zahtjevi
 | Identifikator    | FZ-1 |
 | -------- | ------- |
 | Zahtjev  |  Sustav će omogućiti studentima prijavu u aplikaciju. |
@@ -149,13 +149,13 @@ U narednim verzijama planirana je realizacija ostalih zahtjeva:
 * FZ-6 – Sustav će omogućiti ispis podataka o brzini pripreme obroka
 * FZ-8 – Sustav će izraditi izvještaj koji će sadržavati podatke o najpopularnijim jelima za određeni dan/tjedan/mjesec.
 
-## Nefunkcionalni zahtjevi
+## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
 NFZ-1 -Sustav će imati prilagodljivo korisničko sučelje koje se prilagođava različitim veličinama ekrana i uređajima. Ovo uključuje osiguravanje da se sučelje pravilno prikazuje na računalima, tabletima i mobilnim uređajima te da se omogući optimalno korisničko iskustvo bez obzira na veličinu ekrana.
 ### 4.2. Upotrebljivost softvera
 NFZ-2 - Softver treba sadržavati softverska pomagala za čitanje ekrana, prilagodbu veličine fontova i kontrasta radi olakšavanja korištenja osobama s oštećenjem vida.
 
-## Skice zaslona
+## 5. Skice zaslona
 Skica zaslona za prijavu u aplikaciju
 ![Skica prijave u aplikaciju](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20215459.png)
 
