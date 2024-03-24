@@ -1,7 +1,7 @@
 # Specifikacija softverskih zahtjeva za Sustav za praćenje narudžbi u studentskom restoranu<br />
 <br />
 
-####  Kolegij: Programsko inženjerstvo<br />Akademska godina:2023/2024<br />Autor: Tin Muhar<br />Datum: Ožujak 2024. godine
+####  Kolegij: Programsko inženjerstvo<br />Akademska godina: 2023/2024<br />Autor: Tin Muhar<br />Datum: Ožujak 2024. godine
 <br />
 <br />
 
@@ -33,10 +33,19 @@ S obzirom na opisane probleme i nedostatke studentkog restorana te očekivanja k
 ˝Zakon o fiskalizaciji u prometu gotovinom˝, 2024.  [Online]. Available: https://www.zakon.hr/z/548/Zakon-o-fiskalizaciji-u-prometu-gotovinom
 
  ### 1.5.Struktura dokumenta
-U 2. poglavlju MeniKritik stavljamo u kontekst i odnos s drugim povezanim sustavima, opisujemo funkcije proizvoda, karakteristike korisnika koji će korstiti softversko rješenje i ograničenja koja mogu djelovati ograničavajuće na sam razvoj sustava. <br />
-U 3. poglavlju definiramo funkcionalne zahtjeve za MeniKritik koje programeri i dizajneri trebaju uzeti u obzir tijekom osmišljavanja i implementacije softverskom rješenja.<br />
-U 4. poglavlju definiramo nefunkcionalne zahtjeve za MeniKritik koji se odnose na izgled i upotrebljivost softvera. <br />
-U 5. poglavlju su prikazane skice koje olakšavaju vizualizaciju interakcije korisnika sa sustavom.
+U **2. poglavlju** MeniKritik stavljamo u kontekst i odnos s drugim povezanim sustavima, opisujemo funkcije proizvoda, karakteristike korisnika koji će korstiti softversko rješenje i ograničenja koja mogu djelovati ograničavajuće na sam razvoj sustava.
+ 
+<br />
+
+U **3. poglavlju** definiramo funkcionalne zahtjeve za MeniKritik koje programeri i dizajneri trebaju uzeti u obzir tijekom osmišljavanja i implementacije softverskom rješenja.
+
+<br />
+
+U **4. poglavlju** definiramo nefunkcionalne zahtjeve za MeniKritik koji se odnose na izgled i upotrebljivost softvera. 
+
+<br />
+
+U **5. poglavlju** su prikazane skice koje olakšavaju vizualizaciju interakcije korisnika sa sustavom.
 
 ## 2. Općeniti opis
 ### 2.1.Perspektiva proizvoda
