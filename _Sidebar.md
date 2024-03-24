@@ -1,8 +1,8 @@
 # Sadržaj
 ## [Specifikacija korisničkih zahtjeva](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#specifikacija-softverskih-zahtjevaza-sustav-za-pra%C4%87enje-narud%C5%BEbi-u-studentskom-restoranu)
 1. [Uvod](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
-* [Svrha](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
-* [Opseg](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Svrha](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#11svrha)
+* [Opseg](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#12opseg)
 * [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
 * [Reference](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
 * [Struktura dokumenta](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
