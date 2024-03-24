@@ -157,3 +157,6 @@ Skica zaslona za narudžbe a la carte
 
 Skica zaslona za praćenje statusa narudžbe
 ![Status narudžbe](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20213450.png)
+
+Skica zaslona za definiranje menija
+![Definiranje menija](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20220418.png)
