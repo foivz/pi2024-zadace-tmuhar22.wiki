@@ -1,19 +1,16 @@
 # Sadržaj
-## Specifikacija korisničkih zahtjeva
-1. Uvod 
-- 1.1. Svrha
-- 1.2. Opseg
-- 1.3. Definicije, akronimi i skraćenice
-- 1.4. Reference
-- 1.5. Struktura dokumenta
-2. Opis softverskog sustava
-- 2.1. Perspektiva proizvoda
-- 2.2. Funkcije proizvoda
-- 2.3. Karakteristike korisnika
-- 2.4. Ograničenja
-- 2.5. Pretpostavke i ovisnosti
-- 2.6. Ostalo
-3. Funkcionalni Zahtjevi
-- 3.1. Dinamika realizacije zahtjeva
-4. Nefunkcionalni zahtjevi
-5. Skice zaslona
+## [Specifikacija korisničkih zahtjeva](https://github.com/org/tim/wiki/Projektna-dokumentacija)
+1. [Uvod](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+2. [Opis softverskog sustava](https://github.com/org/tim/wiki/Projektnadokumentacija#terminski-plan-projekta)
+3. [Funkcionalni zahtjevi](https://github.com/org/tim/wiki/Projektna-dokumentacija#gantogram)
+4. [Nefunkcionalni zahtjevi](https://github.com/org/tim/wiki/Projektnadokumentacija#izra%C4%8Dun-tro%C5%A1kova)
+
+
+
+
+
+
+
+
+
+
