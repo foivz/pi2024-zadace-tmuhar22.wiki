@@ -155,3 +155,5 @@ Skica zaslona za recenziju obroka
 Skica zaslona za narudžbe a la carte
 ![Narudžbe a la carte](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20211632.png)
 
+Skica zaslona za praćenje statusa narudžbe
+![Status narudžbe](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20213450.png)
