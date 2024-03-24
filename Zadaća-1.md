@@ -82,10 +82,13 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Identifikator    | FZ-1 |
 | -------- | ------- |
 | Zahtjev  |  Sustav će omogućiti studentima prijavu u aplikaciju. |
-| Obrazloženje |   MeniKritik treba omogućiti studentima ulazak u aplikaciju putem prijave koja se sastoji od korisničkog imena i lozinke.   |
-| Način provjere    |   Unošenje ispravnog korisničkog imena i lozinke treba omogućiti korisniku ulazak u aplikaciju i daljnji rad u aplikaciji. Neispravno uneseni podatci trebaju javiti poruku greške i onemogućiti ulazak u aplikaciju. |
+| Obrazloženje |   MeniKritik treba omogućiti studentima ulazak u aplikaciju putem prijave koja se sastoji od JMBAG-a i lozinke.   |
+| Način provjere    |   Unošenje ispravnog JMBAG-a i lozinke treba omogućiti korisniku ulazak u aplikaciju i daljnji rad u aplikaciji. Neispravno uneseni podatci trebaju javiti poruku greške i onemogućiti ulazak u aplikaciju. |
 | Prioritet [1-5]    |  1   |
 | Izvor/Porijeklo   | Voditelj menze   |
+
+Skica zaslona za prijavu u aplikaciju
+![Skica prijave u aplikaciju](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20215459.png)
 
 | Identifikator    | FZ-2 |
 | -------- | ------- |
@@ -94,6 +97,9 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Način provjere    | Kako bi se ova funkcionalnost ispitala moraju biti ispunjeni sljedeći uvjeti: Korisnik ne smije imati mogućnost recenziranja istog jela više puta, u sustavu se ne smiju moći recenzirati narudžbe koje su starije od 24 sata, ocjene moraju biti u rasponu od 1 do 5 i recenzija mora sadržavati 3 dijela, jedan za ocjenu okusa, jedan za ocjenu količine hrane i jedno opcionalno polje za dodatne komentare.   |
 | Prioritet [1-5]    |  1   |
 | Izvor/Porijeklo   | Voditelj menze   |
+
+Skica zaslona za recenziju obroka
+![Recenzija obroka](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20210209.png)
 
 | Identifikator    | FZ-3 |
 | -------- | ------- |
@@ -110,6 +116,9 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Način provjere    |  Korisnicima bi u aplikaciji trebale biti vidljive sve moguće narudžbe koje su dostupne za taj dan. Nakon odabira narudžbe, ona se treba upisati u sustav i treba biti vidljiva radnicima u studentskom restoranu. Narudžbe koje su naručene na ovaj način trebaju se moći platiti kreditnim karticama i treba biti omogućeno korištenje kupona za plaćanje.   |
 | Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
+
+Skica zaslona za narudžbe a la carte
+![Narudžbe a la carte](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20211632.png)
 
 | Identifikator    |FZ-5  |
 | -------- | ------- |
@@ -134,6 +143,9 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Način provjere    |  Svaki dan mora imati unesena tri menija. Prilikom unosa stavki u meni, sva polja moraju biti unesena. Ako neka kategorija nema niti jednu stavku, sustav treba vratiti grešku.  |
 | Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
+
+Skica zaslona za definiranje menija
+![Definiranje menija](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20220418.png)
 
 | Identifikator    | FZ-8 |
 | -------- | ------- |
