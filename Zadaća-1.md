@@ -51,71 +51,69 @@ Tijekom izrade softverskog rješenja ne očekuju se značajne promjene koje bi u
 ### 2.6.Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
 ## Funkcionalni zahtjevi
-| Identifikator    |  |
+| Identifikator    | FZ-1 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  |  Sustav će omogućiti studentima prijavu u aplikaciju. |
+| Obrazloženje |   MeniKritik treba omogućiti studentima ulazak u aplikaciju putem prijave koja se sastoji od korisničkog imena i lozinke.   |
+| Način provjere    |   Unošenje ispravnog korisničkog imena i lozinke treba omogućiti korisniku ulazak u aplikaciju i daljnji rad u aplikaciji. Neispravno uneseni podatci trebaju javiti poruku greške i onemogućiti ulazak u aplikaciju. |
+| Prioritet [1-5]    |  1   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    | FZ-2 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  |Sustav će omogućiti studentima recenziranje obroka u aplikaciji.   |
+| Obrazloženje |  Studenti imaju priliku recenzirati jelo koje su netom konzumirali. Studenti jednu narudžbu mogu recenzirati samo jednom. U sustavu se treba nalaziti narudžba vezana uz studenta i jelo koje je naručio kako bi mogao dati recenziju. Narudžba ne smije biti starija od 24 sata. Obroci bi se trebali ocjenjivati na skali od 1, koja označava najlošiju ocjenu, do 5 koja označava najbolju ocjenu. Ocjene se daju za okus, a potom i za količinu hrane. Na kraju treba postojati opcionalno polje koje korisniku omogućava davanje dodatnih komentara.  |
+| Način provjere    | Kako bi se ova funkcionalnost ispitala moraju biti ispunjeni sljedeći uvjeti: Korisnik ne smije imati mogućnost recenziranja istog jela više puta, u sustavu se ne smiju moći recenzirati narudžbe koje su starije od 24 sata, ocjene moraju biti u rasponu od 1 do 5 i recenzija mora sadržavati 3 dijela, jedan za ocjenu okusa, jedan za ocjenu količine hrane i jedno opcionalno polje za dodatne komentare.   |
+| Prioritet [1-5]    |  1   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    | FZ-3 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  | Sustav će omogućiti skupljanje poklon bodova koji se mogu pretvoriti u kupone  |
+| Obrazloženje |   Nakon stvaranja recenzije korisnicima se poklanjaju poklon bodovi koje se mogu pretvoriti u kupone. Kuponima će studenti moći platiti narudžbu. Studentu bi se trebao smanjiti saldo kupona prilikom evidentiranja narudžbe plaćene kuponima.   |
+| Način provjere    |  Studentu bi se nakon recenzije trebali dodijeliti poklon bodovi koji se mogu pretvoriti u kupone ako je student sakupio dovoljno bodova. Treba biti omogućeno plćanje narudžbi s kuponima. Nakon plaćanja kuponom, njegov se saldo treba smanjiti prilikom evidencije narudžbe.   |
+| Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    | FZ-4 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  | Sustav će omogućiti studentima stvaranje a la carte narudžbi kroz aplikaciju  |
+| Obrazloženje |   Kako bi se smanjilo čekanje tijekom kritičnih sati u menzi, sustav bi trebao omogućiti stvaranje a la carte narudžbe kroz aplikaciju umjesto naručivanja na blagajni menze.   |
+| Način provjere    |  Korisnicima bi u aplikaciji trebale biti vidljive sve moguće narudžbe koje su dostupne za taj dan. Nakon odabira narudžbe, ona se treba upisati u sustav i treba biti vidljiva radnicima u studentskom restoranu. Narudžbe koje su naručene na ovaj način trebaju se moći platiti kreditnim karticama i treba biti omogućeno korištenje kupona za plaćanje.   |
+| Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    |FZ-5  |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  | Sustav će omogućiti evidentiranje narudžbi napravljenih na blagajni.  |
+| Obrazloženje |  Zaposlenici mogu evidentirati uobičajene narudžbe napravljene na blagajni, a pri tome mora se zabilježiti kojem studentu narudžba pripada prema identifikacijskom broju X-ice. Radi lakše evidencije, aplikacija će omogućiti samo upis narudžbe cijelog menija.    |
+| Način provjere    |  Sustav mora omogućiti evidentiranje narudžbi koje su napravljene na blagajni na način da se uz svaku narudžbu mora upisati broj X-ice studenta koji je naručio jelo. Narudžba se treba spremiti u sustav i uz svaku narudžbu mora pisati broj X-ice kako bi se znalo koji je student naručio koje jelo.  |
+| Prioritet [1-5]    |  1   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    |FZ-6  |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  | Sustav će omogućiti ispis podataka o brzini pripreme obroka.  |
+| Obrazloženje |  Kako bi se zaposlenicima omogućio uvid u stanje, kroz modul za izvještavanje, sustav bi trebao omogućiti izvještavanje o brzini pripreme narudžbi. Podatci o brzini pripreme će se koristiti kao indikator da određena stavka iz popisa a-la-carte jela stvara gužvu te bi se trebala prilagoditi ili u potpunosti maknuti iz ponude.    |
+| Način provjere    |   Sustav bi trebao bilježiti vremena kada je narudžba zadana, kada je krenula priprema jela, kada je priprema gotova i kada je narudžba poslužena. Razlika u vremenu kada je jelo posluženo i kada je narudžba zadana predstavlja vrijeme koje je bilo potrebno za isporuku narudžbe. |
+| Prioritet [1-5]    |  4   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    | FZ-7 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  |  Sustav će omogućiti zaposlenicima ručni unos menija za svaki dan u tjednu. |
+| Obrazloženje |   Za svaki dan u tjednu radnici studentskog restorana unose tri menija, gdje svaki od njih mora imati po jednu od stavki iz svake od sljedećih kategorija: juha, glavno jelo, prilog, desert.   |
+| Način provjere    |  Svaki dan mora imati unesena tri menija. Prilikom unosa stavki u meni, sva polja moraju biti unesena. Ako neka kategorija nema niti jednu stavku, sustav treba vratiti grešku.  |
+| Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
-| Identifikator    |  |
+| Identifikator    | FZ-8 |
 | -------- | ------- |
-| Zahtjev  |   |
-| Obrazloženje |      |
-| Način provjere    |    |
-| Prioritet [1-5]    |     |
+| Zahtjev  | Sustav će izraditi izvještaj koji će sadržavati podatke o najpopularnijim jelima za određeni dan/tjedan/mjesec.  |
+| Obrazloženje |   Sustav bi trebao izrađivati izvještaje koji će prikazivati najpopularnija jela za određeni dan/tjedan/mjesec na način da iz sustava uzima podatke o jelima koja se najčešće naručuju.   |
+| Način provjere    | U izvještaju se trebaju nalaziti sva jela poredana po učestalosti naručivanja. Izvještaj treba biti strukturiran tako da su na vrhu popisa jela koja se najčešće naručuju, a na dnu jela koja se najrjeđe naručuju. Na popisu se ne smije nalaziti jelo koje nije u katalogu svih dostupnih jela.   |
+| Prioritet [1-5]    | 3    |
 | Izvor/Porijeklo   | Voditelj menze   |
-
-
 
 
 
