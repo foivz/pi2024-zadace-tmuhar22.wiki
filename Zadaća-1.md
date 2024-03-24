@@ -1,7 +1,7 @@
 # Specifikacija softverskih zahtjeva<br />za<br /> Sustav za praćenje narudžbi u studentskom restoranu<br />
 <br />
 
-####  Kolegij: Programsko inženjerstvo<br />Akademska godina:2023/2024<br />Autor: Tin Muhar<br />Datum: 20.3.2024.
+####  Kolegij: Programsko inženjerstvo<br />Akademska godina:2023/2024<br />Autor: Tin Muhar<br />Datum: Ožujak 2024. godine
 <br />
 <br />
 <br />
@@ -125,5 +125,27 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Izvor/Porijeklo   | Voditelj menze   |
 
 ## 3.1.Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera biti će realizirani zahtjevi sa najvećim prioritetom i dva zahtjeva s prioritetom 2. To uključuje:
+* FZ-1 - Sustav će omogućiti studentima prijavu u aplikaciju.
+* FZ-2 - Sustav će omogućiti studentima recenziranje obroka u aplikaciji.
+* FZ-5 - Sustav će omogućiti evidentiranje narudžbi napravljenih na blagajni.
+* FZ-7 - Sustav će omogućiti zaposlenicima ručni unos menija za svaki dan u tjednu.
+* FZ-4 - Sustav će omogućiti studentima stvaranje a la carte narudžbi kroz aplikaciju.
+
+<br />
+ 
+U narednim verzijama planirana je realizacija ostalih zahtjeva:
+* FZ-3 – Sustav će omogućiti skupljanje poklon bodova koji se mogu pretvoriti u kupone.
+* FZ-6 – Sustav će omogućiti ispis podataka o brzini pripreme obroka
+* FZ-8 – Sustav će izraditi izvještaj koji će sadržavati podatke o najpopularnijim jelima za određeni dan/tjedan/mjesec.
+
+## Nefunkcionalni zahtjevi
+### 4.1. Izgled softvera
+NFZ-1 -Sustav će imati prilagodljivo korisničko sučelje koje se prilagođava različitim veličinama ekrana i uređajima. Ovo uključuje osiguravanje da se sučelje pravilno prikazuje na računalima, tabletima i mobilnim uređajima te da se omogući optimalno korisničko iskustvo bez obzira na veličinu ekrana.
+### 4.2. Upotrebljivost softvera
+NFZ-2 - Softver treba sadržavati softverska pomagala za čitanje ekrana, prilagodbu veličine fontova i kontrasta radi olakšavanja korištenja osobama s oštećenjem vida.
+
+## Skice zaslona
+
 
 
