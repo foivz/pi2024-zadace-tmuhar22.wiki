@@ -1,10 +1,24 @@
 # Sadržaj
 ## [Specifikacija korisničkih zahtjeva](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#specifikacija-softverskih-zahtjevaza-sustav-za-pra%C4%87enje-narud%C5%BEbi-u-studentskom-restoranu)
 1. [Uvod](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Svrha](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Opseg](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Reference](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Struktura dokumenta](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
 2. [Opis softverskog sustava](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#op%C4%87eniti-opis)
+* [Perspektiva proizvoda](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Funkcije proizvoda](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Karakteristike korisnika](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Ograničenja](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Pretpostavke i ovisnosti](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Ostalo](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
 3. [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#funkcionalni-zahtjevi)
+* [Dinamika realizacije zahtjeva](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
 4. [Nefunkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#nefunkcionalni-zahtjevi)
-5. [Skice](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#skice-zaslona)
+* [Izgled softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Upotrebljivost softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#skice-zaslona)
 
 
 
