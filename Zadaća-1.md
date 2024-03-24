@@ -147,6 +147,6 @@ NFZ-2 - Softver treba sadržavati softverska pomagala za čitanje ekrana, prilag
 
 ## Skice zaslona
 Skica zaslona za prijavu u aplikaciju
-
+![Skica prijave u aplikaciju](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20204155.png)
 
 
