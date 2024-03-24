@@ -19,8 +19,17 @@ S obzirom na opisane probleme i nedostatke studentkog restorana te očekivanja k
 * POS – „Point of Sale“ je računalni sustav za gotovinsku i bezgotovinsku naplatu na prodajnim mjestima.
 ### 1.4.Reference
 ˝ISSP Srce.˝ ISSP,2024.  [Online]. Available: https://issp.srce.hr/
+
+<br />
+
 ˝SCVZ - Studentski centar u Varaždinu˝ 2024.  [Online]. Available: https://www.scvz.unizg.hr/
+
+<br />
+
 ˝General Data Protection Regulation Compliance˝, GDPR, 2024.  [Online]. Available: https://gdpr.eu/
+
+<br />
+
 ˝Zakon o fiskalizaciji u prometu gotovinom˝, 2024.  [Online]. Available: https://www.zakon.hr/z/548/Zakon-o-fiskalizaciji-u-prometu-gotovinom
 
  ### 1.5.Struktura dokumenta
