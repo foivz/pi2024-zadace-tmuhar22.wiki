@@ -4,6 +4,7 @@
 2. [Opis softverskog sustava](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#op%C4%87eniti-opis)
 3. [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#funkcionalni-zahtjevi)
 4. [Nefunkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#nefunkcionalni-zahtjevi)
+5. [Skice](https://google.com)
 
 
 
