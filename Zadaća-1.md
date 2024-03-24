@@ -1,19 +1,24 @@
 # Specifikacija softverskih zahtjeva<br />za<br /> Sustav za praćenje narudžbi u studentskom restoranu
-## 1.Uvod
-### 1.1.Svrha
+<br />
+<br />
+<br />
+<br />
+ Kolegij : Programsko inženjerstvo<br />Akademska godina: 2023/2024<br />Autor: Tin Muhar<br />Datum: 20.3.2024.
+ 1.Uvod
+ 1.1.Svrha
 Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za softver namijenjen praćenju preferencija studenata i njihovih povratnih informacija kako bi se kontinuirano poboljšala kvaliteta usluge i ponuda hrane. Ciljana skupina specifikacije zahtjeva su dizajneri, programeri, projekt menadžeri koji će izrađivati i implementirati sustav. Također, ovaj je dokument namijenjen i testerima koji će provjeriti ispravnost rješenja te sve zahtjeve koji trebaju biti ukomponirane u sustav. Ovaj će dokument biti koristan za studente i radnike u studentskom restoranu koji iz njega mogu detaljno razumijeti sve mogućnosti koje će sustav omogućavati i kako se pojedine funkcionalnosti koriste i koja su im ograničenja. 
-### 1.2.Opseg
+1.2.Opseg
 Kako bi se poboljšalo zadovoljstvo studenata obrocima koji se poslužuju u varaždinskom studentkom restoranu, Studentski centar Varaždin (SCVZ) želi uvesti novi informacijski sustav za potporu rada restorana. Trenutno u studentskom restoranu ne postoji način recenzije obroka i praćenja statusa narudžbe, što rezultira nezadovoljstvom studenata kvalitetom i ponudom hrane. Recenziranje obroka u studentskom restoranu bi omogućilo voditelju menze da prati ocjene menija i, po potrebi, izmjenjuje njegov sadržaj ili ga u potpunosti ukloni iz ponude. Trenutno stanje ne omogućava praćenje statusa narudžbe što dovodi do toga da studenti nemaju uvid o tome kada će njihova narudžba biti poslužena. Jedan od problema s kojim se studentski restoran susreće je stvaranje gužve tijekom kritičnih sati i dugo čekanje u redu za blagajnu. Studenti bi voljeli unaprijed vidjeli koji se meniji poslužuju tijekom tjedna.
 S obzirom na opisane probleme i nedostatke studentkog restorana te očekivanja korisnika, predlaže se izrada novog softverskog rješenja nazvanog MeniKritik. MeniKritik je potpuno novo rješenje koje će rješiti opisane probleme. Softversko rješenje je usmjereno isključivo studentima jer se za ulazak u aplikaciju koriste podatci s X-ice  ili studentki JMBAG. Osobe koje nemaju jedan od tih podataka ne mogu pristupiti aplikaciji. Također, sva studentska prava će se provjeravati u skladu s Informacijskim sustavom studentskih prava (ISSP).  
-### 1.3.Definicije, akronimi i skraćenice
+1.3.Definicije, akronimi i skraćenice
 * SCVZ – Studentski centar Varaždin je ustanova koja pruža različite usluge i pogodnosti studentima koji studiraju u Varaždinu i okolici.
 * ISSP – Informacijski sustav studentskih prava je sustav koji pruža studentima jednostavan pristup informacijama i uslugama vezanim uz njihova studentska prava.
 * X-ica – identifikacijski dokument kojim se dokazuje status studenta. Osim toga, služi za ostvarenje povoljnije cijene prehrane u studentskom restoranu (menzi) za redovite studente. Na x-ici je dostupna određena svota novaca koju uplaćuje Ministarstvo znanosti i obrazovanja svakih 2 tjedna.
 * JMBAG – Jedinstveni Matični Broj Akademskog Građana jedinstveno određuje svaku osobu akademske zajednice. Sastoji se od 10 znamenki.
 * POS – „Point of Sale“ je računalni sustav za gotovinsku i bezgotovinsku naplatu na prodajnim mjestima.
-### 1.4.Reference
+1.4.Reference
 ˝ISSP Srce.˝ ISSP,2024.  [Online]. Available: https://issp.srce.hr/
-### 1.5.Struktura dokumenta
+ 1.5.Struktura dokumenta
 U 2. poglavlju MeniKritik stavljamo u kontekst i odnos s drugim povezanim sustavima, opisujemo funkcije proizvoda, karakteristike korisnika koji će korstiti softversko rješenje i ograničenja koja mogu djelovati ograničavajuće na sam razvoj sustava. <br />
 U 3. poglavlju definiramo funkcionalne zahtjeve za MeniKritik koje programeri i dizajneri trebaju uzeti u obzir tijekom osmišljavanja i implementacije softverskom rješenja.<br />
 U 4. poglavlju definiramo nefunkcionalne zahtjeve za MeniKritik koji se odnose na izgled, upotrebljivost, performanse i sigurnost softvera. <br />
