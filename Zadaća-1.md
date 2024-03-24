@@ -146,6 +146,7 @@ NFZ-1 -Sustav će imati prilagodljivo korisničko sučelje koje se prilagođava 
 NFZ-2 - Softver treba sadržavati softverska pomagala za čitanje ekrana, prilagodbu veličine fontova i kontrasta radi olakšavanja korištenja osobama s oštećenjem vida.
 
 ## Skice zaslona
+Skica zaslona za prijavu u aplikaciju
 
 
 
