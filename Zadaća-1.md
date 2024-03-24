@@ -103,9 +103,9 @@ Skica zaslona za recenziju obroka
 
 | Identifikator    | FZ-3 |
 | -------- | ------- |
-| Zahtjev  | Sustav će omogućiti skupljanje poklon bodova koji se mogu pretvoriti u kupone  |
+| Zahtjev  | Sustav će omogućiti skupljanje poklon bodova koji se mogu pretvoriti u kupone.  |
 | Obrazloženje |   Nakon stvaranja recenzije korisnicima se poklanjaju poklon bodovi koje se mogu pretvoriti u kupone. Kuponima će studenti moći platiti narudžbu. Studentu bi se trebao smanjiti saldo kupona prilikom evidentiranja narudžbe plaćene kuponima.   |
-| Način provjere    |  Studentu bi se nakon recenzije trebali dodijeliti poklon bodovi koji se mogu pretvoriti u kupone ako je student sakupio dovoljno bodova. Treba biti omogućeno plćanje narudžbi s kuponima. Nakon plaćanja kuponom, njegov se saldo treba smanjiti prilikom evidencije narudžbe.   |
+| Način provjere    |  Studentu bi se nakon recenzije trebali dodijeliti poklon bodovi koji se mogu pretvoriti u kupone ako je student sakupio dovoljno bodova. Treba biti omogućeno plaćanje narudžbi s kuponima. Nakon plaćanja kuponom, njegov se saldo treba smanjiti prilikom evidencije narudžbe.   |
 | Prioritet [1-5]    |  2   |
 | Izvor/Porijeklo   | Voditelj menze   |
 
