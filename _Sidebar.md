@@ -11,13 +11,13 @@
 * [Funkcije proizvoda](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#22funkcije-proizvoda)
 * [Karakteristike korisnika](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#23karakteristike-korisnika)
 * [Ograničenja](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#24ograničenja)
-* [Pretpostavke i ovisnosti](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
-* [Ostalo](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Pretpostavke i ovisnosti](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#25pretpostavke-i-ovisnosti)
+* [Ostalo](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#26ostalo)
 3. [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#funkcionalni-zahtjevi)
-* [Dinamika realizacije zahtjeva](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Dinamika realizacije zahtjeva](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#31dinamika-realizacije-zahtjeva)
 4. [Nefunkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#nefunkcionalni-zahtjevi)
-* [Izgled softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
-* [Upotrebljivost softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#1uvod)
+* [Izgled softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#41izgled-softvera)
+* [Upotrebljivost softvera](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#42upotrebljivost-softvera)
 5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-tmuhar22/wiki/Zada%C4%87a-1#skice-zaslona)
 
 
