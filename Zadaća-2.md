@@ -46,6 +46,7 @@ Student:<br />
 ![Use_case_5](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20185302.png)
 
 #### 2.2.3 Dijagram slijeda UC1 - Recenziranje obroka
+![Use_case_6](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20193914.png)
 #### 2.2.4 Dijagram aktivnosti UC1 - Recenziranje obroka
 #### 2.2.5 Dijagram klasa UC1 - Recenziranje obroka
 
