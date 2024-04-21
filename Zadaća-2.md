@@ -23,7 +23,9 @@ Student:<br />
 4.Naručivanje a la carte: Studenti imaju mogućnost odabira i naručivanja jela iz a la carte ponude. <br />
 5.Praćenje statusa narudžbe: Nakon što student naruči obrok, ima mogućnost pratiti status svoje narudžbe. <br />
 
-### 2.2. Specifikacija slučaja korištenja <naziv UC1>
+### 2.2. Specifikacija slučaja korištenja: Recenziranje obroka
+#### 2.2.1 Detaljna specifikacija UC1 - Recenziranje obroka
+
 | Recenziranje obroka    | Opis |
 | -------- | ------- |
 | Naziv  |  Recenziranje obroka |
@@ -32,12 +34,11 @@ Student:<br />
 | Okidači   |  Sustav pristupa opciji recenziraj obrok   |
 | Preduvjet   |  Student je prijavljen u sustav <br /> Student je naručio obrok <br /> Student je konzumirao obrok unutar 24 sata |
 | Stanje sustava nakonuspješnog izvršenja |  Obrok koji je student konzumirao je recenziran   |
-| Iznimke   | Nije primjenjivo  |
-| Stanje sustava nakon pojave iznimke   | nije primjenjivo  |
+| Iznimke   | Student odustaje od recenzije <br /> Student unosi kometar, ali ne i ocjenu obroka  |
+| Stanje sustava nakon pojave iznimke   | Obrok nije recenziran  |
 | Standardni proces   | Student pristupa recenziji obroka <br/> Sustav dohvaća sve narudžbe koje je student naručio unutar 24 sata <br /> sustav ispisuje sve obroke koje je student naručio u posljednja 24 sata <br /> Student odabire jedan od obroka <br /> Student ocjenjuje odabrani obrok <br /> Sustav sprema ocjenu studenta  |
-| Alernativni proces   | Nije primjenjivo  |
+| Alernativni proces   | Sustav vraća studenta na poćetnu stranicu aplikacije  |
 
-#### 2.2.1 Detaljna specifikacija UC1 - Recenziranje obroka
 #### 2.2.2 Skice ekrana uključenih u UC1 - Recenziranje obroka
 #### 2.2.3 Dijagram slijeda UC1 - Recenziranje obroka
 #### 2.2.4 Dijagram aktivnosti UC1 - Recenziranje obroka
