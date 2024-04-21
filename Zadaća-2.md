@@ -16,12 +16,12 @@ Use case dijagram sa svim funkcionalnim zahtjevima
 
 Popratna pojašnjenja: <br />
 
-Student:
-1.Prijava u aplikaciju: Ovo je osnovni korak koji omogućuje studentima pristup sustavu. Potrebna je prijava kako bi se mogli koristiti ostali elementi sustava
-2.Recenziranje obroka: Studenti imaju mogućnost ocjenjivanja obroka koje su naručili. Ovo pruža povratne informacije restoranu o kvaliteti obroka i pomaže u poboljšanju usluge. 
-3.Prikupljanje bodova: Kada student recenzira obrok, skuplja bodove koji se mogu iskoristiti za dobivanje kupona za plaćanje budućih obroka. 
-4.Naručivanje a la carte: Studenti imaju mogućnost odabira i naručivanja jela iz a la carte ponude. 
-5.Praćenje statusa narudžbe: Nakon što student naruči obrok, ima mogućnost pratiti status svoje narudžbe.
+Student:<br />
+1.Prijava u aplikaciju: Ovo je osnovni korak koji omogućuje studentima pristup sustavu. Potrebna je prijava kako bi se mogli koristiti ostali elementi sustava<br />
+2.Recenziranje obroka: Studenti imaju mogućnost ocjenjivanja obroka koje su naručili. Ovo pruža povratne informacije restoranu o kvaliteti obroka i pomaže u poboljšanju usluge. <br />
+3.Prikupljanje bodova: Kada student recenzira obrok, skuplja bodove koji se mogu iskoristiti za dobivanje kupona za plaćanje budućih obroka. <br />
+4.Naručivanje a la carte: Studenti imaju mogućnost odabira i naručivanja jela iz a la carte ponude. <br />
+5.Praćenje statusa narudžbe: Nakon što student naruči obrok, ima mogućnost pratiti status svoje narudžbe. <br />
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
