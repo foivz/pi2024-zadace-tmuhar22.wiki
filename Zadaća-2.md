@@ -9,7 +9,7 @@
  ### 2.1. Opis slučajeva korištenja
 
 Use case dijagram sa svim funkcionalnim zahtjevima
-![Recenzija obroka](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20210209.png)
+![Use_case_1](Documentation/use_case_1.png)
 
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
