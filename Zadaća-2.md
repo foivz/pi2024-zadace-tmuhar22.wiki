@@ -69,10 +69,10 @@ Student:<br />
 #### 2.3.2 Skice ekrana uključenih u UC2
 ![Use_case_10](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20215823.png)
 #### 2.3.3 Dijagram slijeda UC2
-![Use_case_10](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20223145.png)
+![Use_case_11](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20223145.png)
 #### 2.3.4 Dijagram aktivnosti UC2
-![Use_case_10](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20223145.png)
+![Use_case_12](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20224522.png)
 #### 2.3.5 Dijagram klasa UC2
-  
+![Use_case_13](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20224522.png)
 ### 2.4. Kompletan dijagram klasa
 ### 2.5. Kompletan model podataka (ERA dijagram)
