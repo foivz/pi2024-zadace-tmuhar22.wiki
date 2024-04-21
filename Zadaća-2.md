@@ -9,6 +9,8 @@
  ### 2.1. Opis slučajeva korištenja
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
+
+
 #### 2.2.1 Detaljna specifikacija UC1
 #### 2.2.2 Skice ekrana uključenih u UC1
 #### 2.2.3 Dijagram slijeda UC1
