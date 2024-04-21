@@ -8,9 +8,20 @@
  ## 2. Specifikacija dizajna programskog proizvoda MeniKritik
  ### 2.1. Opis slučajeva korištenja
 
+Uvodno pojašnjenje: <br />
+Use case dijagram koji sam kreirao za studentski restoran predstavlja interakciju između studenata i radnika u restoranu. Glavni cilj ovog sustava je olakšati studentima naručivanje obroka, recenziranje obroka i praćenje statusa narudžbe, dok radnicima pruža alate za upravljanje narudžbama, menijem i ocjenama obroka.
+
 Use case dijagram sa svim funkcionalnim zahtjevima
 ![Use_case_1](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/use_case_1.png)
 
+Popratna pojašnjenja: <br />
+
+Student:
+1.Prijava u aplikaciju: Ovo je osnovni korak koji omogućuje studentima pristup sustavu. Potrebna je prijava kako bi se mogli koristiti ostali elementi sustava
+2.Recenziranje obroka: Studenti imaju mogućnost ocjenjivanja obroka koje su naručili. Ovo pruža povratne informacije restoranu o kvaliteti obroka i pomaže u poboljšanju usluge. 
+3.Prikupljanje bodova: Kada student recenzira obrok, skuplja bodove koji se mogu iskoristiti za dobivanje kupona za plaćanje budućih obroka. 
+4.Naručivanje a la carte: Studenti imaju mogućnost odabira i naručivanja jela iz a la carte ponude. 
+5.Praćenje statusa narudžbe: Nakon što student naruči obrok, ima mogućnost pratiti status svoje narudžbe.
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
