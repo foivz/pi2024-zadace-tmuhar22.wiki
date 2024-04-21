@@ -67,6 +67,8 @@ Student:<br />
 | Standardni proces   | Radnik pristupa pregledu ocjena obroka <br/> Sustav dohvaća sve ocjenjene obroke <br /> sustav ispisuje sve ocjene obroka koje je našao <br />  |
 | Alernativni proces   | nije primjenjivo  |
 #### 2.3.2 Skice ekrana uključenih u UC2
+![Use_case_9](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20184702.png)
+![Use_case_10](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20184702.png)
 #### 2.3.3 Dijagram slijeda UC2
 #### 2.3.4 Dijagram aktivnosti UC2
 #### 2.3.5 Dijagram klasa UC2
