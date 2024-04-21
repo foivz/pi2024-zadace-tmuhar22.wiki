@@ -34,7 +34,8 @@ Student:<br />
 | Stanje sustava nakonuspješnog izvršenja |  Obrok koji je student konzumirao je recenziran   |
 | Iznimke   | Nije primjenjivo  |
 | Stanje sustava nakon pojave iznimke   | nije primjenjivo  |
-| Standardni proces   | Student pristupa recenziji obroka <br/>  |
+| Standardni proces   | Student pristupa recenziji obroka <br/> Sustav dohvaća sve narudžbe koje je student naručio unutar 24 sata <br /> sustav ispisuje sve obroke koje je student naručio u posljednja 24 sata <br /> Student odabire jedan od obroka <br /> Student ocjenjuje odabrani obrok <br /> Sustav sprema ocjenu studenta  |
+| Alernativni proces   | Nije primjenjivo  |
 
 #### 2.2.1 Detaljna specifikacija UC1 - Recenziranje obroka
 #### 2.2.2 Skice ekrana uključenih u UC1 - Recenziranje obroka
