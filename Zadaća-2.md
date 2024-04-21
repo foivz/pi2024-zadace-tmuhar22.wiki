@@ -24,17 +24,17 @@ Student:<br />
 5.Praćenje statusa narudžbe: Nakon što student naruči obrok, ima mogućnost pratiti status svoje narudžbe. <br />
 
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
-| Naziv    | Opis |
+| Recenziranje obroka    | Opis |
 | -------- | ------- |
-| Naziv  |   |
-| Kratki opis |    |
-| Sudionici    |  |
-| Okidači   |     |
-| Preduvjet   |    |
-| Stanje sustava nakonuspješnog izvršenja |     |
-| Iznimke   |   |
-| Stanje sustava nakon pojave iznimke   |   |
-| Standardni proces   |   |
+| Naziv  |  Recenziranje obroka |
+| Kratki opis |  Sustav će omogućiti studentu recenziranje obroka  |
+| Sudionici    | Student |
+| Okidači   |  Sustav pristupa opciji recenziraj obrok   |
+| Preduvjet   |  Student je prijavljen u sustav <br /> Student je naručio obrok <br /> Student je konzumirao obrok unutar 24 sata |
+| Stanje sustava nakonuspješnog izvršenja |  Obrok koji je student konzumirao je recenziran   |
+| Iznimke   | Nije primjenjivo  |
+| Stanje sustava nakon pojave iznimke   | nije primjenjivo  |
+| Standardni proces   | Student pristupa recenziji obroka <br/>  |
 
 #### 2.2.1 Detaljna specifikacija UC1 - Recenziranje obroka
 #### 2.2.2 Skice ekrana uključenih u UC1 - Recenziranje obroka
