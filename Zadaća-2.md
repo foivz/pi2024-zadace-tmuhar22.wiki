@@ -26,11 +26,11 @@ Student:<br />
 ### 2.2. Specifikacija slučaja korištenja <naziv UC1>
 
 
-#### 2.2.1 Detaljna specifikacija UC1
-#### 2.2.2 Skice ekrana uključenih u UC1
-#### 2.2.3 Dijagram slijeda UC1
-#### 2.2.4 Dijagram aktivnosti UC1
-#### 2.2.5 Dijagram klasa UC1
+#### 2.2.1 Detaljna specifikacija UC1 - Recenziranje obroka
+#### 2.2.2 Skice ekrana uključenih u UC1 - Recenziranje obroka
+#### 2.2.3 Dijagram slijeda UC1 - Recenziranje obroka
+#### 2.2.4 Dijagram aktivnosti UC1 - Recenziranje obroka
+#### 2.2.5 Dijagram klasa UC1 - Recenziranje obroka
 
 ### 2.3. Specifikacija slučaja korištenja <naziv UC2>
 #### 2.3.1 Detaljna specifikacija UC2
