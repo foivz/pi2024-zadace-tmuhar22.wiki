@@ -31,7 +31,7 @@ Student:<br />
 | Naziv  |  Recenziranje obroka |
 | Kratki opis |  Sustav će omogućiti studentu recenziranje obroka  |
 | Sudionici    | Student |
-| Okidači   |  Sustav pristupa opciji recenziraj obrok   |
+| Okidači   |  Student pristupa opciji recenziraj obrok   |
 | Preduvjet   |  Student je prijavljen u sustav <br /> Student je naručio obrok <br /> Student je konzumirao obrok unutar 24 sata |
 | Stanje sustava nakonuspješnog izvršenja |  Obrok koji je student konzumirao je recenziran   |
 | Iznimke   | Student odustaje od recenzije <br /> Student unosi kometar, ali ne i ocjenu obroka  |
@@ -52,20 +52,20 @@ Student:<br />
 #### 2.2.5 Dijagram klasa UC1 - Recenziranje obroka
 ![Use_case_8](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20213554.png)
 
-### 2.3. Specifikacija slučaja korištenja <naziv UC2>
-#### 2.3.1 Detaljna specifikacija UC2
-| Recenziranje obroka    | Opis |
+### 2.3. Specifikacija slučaja korištenja Pregled ocjena menija
+#### 2.3.1 Detaljna specifikacija UC2 - Pregled ocjena menija
+| Pregled ocjena menija    | Opis |
 | -------- | ------- |
-| Naziv  |  Recenziranje obroka |
-| Kratki opis |  Sustav će omogućiti studentu recenziranje obroka  |
-| Sudionici    | Student |
-| Okidači   |  Sustav pristupa opciji recenziraj obrok   |
-| Preduvjet   |  Student je prijavljen u sustav <br /> Student je naručio obrok <br /> Student je konzumirao obrok unutar 24 sata |
-| Stanje sustava nakonuspješnog izvršenja |  Obrok koji je student konzumirao je recenziran   |
-| Iznimke   | Student odustaje od recenzije <br /> Student unosi kometar, ali ne i ocjenu obroka  |
-| Stanje sustava nakon pojave iznimke   | Obrok nije recenziran  |
-| Standardni proces   | Student pristupa recenziji obroka <br/> Sustav dohvaća sve narudžbe koje je student naručio unutar 24 sata <br /> sustav ispisuje sve obroke koje je student naručio u posljednja 24 sata <br /> Student odabire jedan od obroka <br /> Student ocjenjuje odabrani obrok <br /> Sustav sprema ocjenu studenta  |
-| Alernativni proces   | Sustav vraća studenta na poćetnu stranicu aplikacije  |
+| Naziv  |  Pregled ocjena menija |
+| Kratki opis |  Sustav će omogućiti radniku u restoranu pregled ocjenjenih menija  |
+| Sudionici    | Radnik u studentskom restoranu |
+| Okidači   |  Radnik pristupa opciji pregledaj ocjene menija   |
+| Preduvjet   |  Postoji barem jedna recenzija |
+| Stanje sustava nakonuspješnog izvršenja |  Radnik ima uvid u sve ocjene obroka   |
+| Iznimke   | nema |
+| Stanje sustava nakon pojave iznimke   | nije primjenjivo |
+| Standardni proces   | Radnik pristupa pregledu ocjena obroka <br/> Sustav dohvaća sve ocjenjene obroke <br /> sustav ispisuje sve ocjene obroka koje je našao <br />  |
+| Alernativni proces   | nije primjenjivo  |
 #### 2.3.2 Skice ekrana uključenih u UC2
 #### 2.3.3 Dijagram slijeda UC2
 #### 2.3.4 Dijagram aktivnosti UC2
