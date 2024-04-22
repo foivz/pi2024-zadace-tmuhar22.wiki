@@ -37,13 +37,18 @@ Student:<br />
 | Iznimke   | Student odustaje od recenzije <br /> Student unosi kometar, ali ne i ocjenu obroka  |
 | Stanje sustava nakon pojave iznimke   | Obrok nije recenziran  |
 | Standardni proces   | Student pristupa recenziji obroka <br/> Sustav dohvaća sve narudžbe koje je student naručio unutar 24 sata <br /> sustav ispisuje sve obroke koje je student naručio u posljednja 24 sata <br /> Student odabire jedan od obroka <br /> Student ocjenjuje odabrani obrok <br /> Sustav sprema ocjenu studenta  |
-| Alernativni proces   | Sustav vraća studenta na poćetnu stranicu aplikacije  |
+| Alernativni proces   | Sustav vraća studenta na poćetnu stranicu aplikacije. Sustav vraća pogrešku  |
+
+Prvi use case koji ću detaljnije razraditi je recenziranje obroka u studentskom restoranu. Okidač u ovom slučaju predstavlja trenutak kada student klikne na gumb recenziran obrok koji se nalazi u aplikaciji nakon što se student prijavi. Poseban uvjet koji mora biti ispoštovan je da obrok mora biti konzumiran unutar 24 sata kako bi se mogao recenzirati. <br /> Iznimke koje se mogu pojaviti su da student odustane od recenzije, u tom slučaju sustav studenta vraća na početnu stranicu. Također, može se desiti da student unese samo komentar, a ne i ocjenu obroka što dovodi do javljanja pogreške.
+
 
 #### 2.2.2 Skice ekrana uključenih u UC1 - Recenziranje obroka
 ![Use_case_2](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20215459.png)
 ![Use_case_3](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20184702.png)
 ![Use_case_4](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-03-24%20210209.png)
 ![Use_case_5](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20185302.png)
+
+Prikazani se skice koje prikazuju prijavu u aplikaciju koja je nužna za daljnji rad u aplikaciji, zatim skica koja prikazuje kako student dolazi do mogućnosti recenziranja obroka. Nakon recenzirnanja imamo i skicu koja prikazuje kako student dobiva poklon bodove kao nagradu za recenziranje.
 
 #### 2.2.3 Dijagram slijeda UC1 - Recenziranje obroka
 ![Use_case_6](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20193914.png)
