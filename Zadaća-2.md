@@ -79,6 +79,6 @@ Prikazani se skice koje prikazuju prijavu u aplikaciju koja je nužna za daljnji
 #### 2.3.5 Dijagram klasa UC2
 ![Use_case_13](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20230506.png)
 ### 2.4. Kompletan dijagram klasa
-![Use_case_14](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-22%20002157.png)
+![Use_case_14](Documentation/Snimka zaslona 2024-06-12 222101.png)
 ### 2.5. Kompletan model podataka (ERA dijagram)
 ![Use_case_15](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-22%20025453.png)
