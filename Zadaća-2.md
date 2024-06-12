@@ -54,7 +54,7 @@ Prikazani se skice koje prikazuju prijavu u aplikaciju koja je nužna za daljnji
 #### 2.2.4 Dijagram aktivnosti UC1 - Recenziranje obroka
 ![Use_case_7](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20200706.png)
 #### 2.2.5 Dijagram klasa UC1 - Recenziranje obroka
-![Use_case_8](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-04-21%20213554.png)
+![Use_case_8](https://github.com/foivz/pi2024-zadace-tmuhar22/blob/master/Documentation/Snimka%20zaslona%202024-06-12%20230143.png)
 
 ### 2.3. Specifikacija slučaja korištenja Pregled ocjena menija
 #### 2.3.1 Detaljna specifikacija UC2 - Pregled ocjena menija
